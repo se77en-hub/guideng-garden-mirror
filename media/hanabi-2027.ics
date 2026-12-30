@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kokoni Akari//New Year 2027//JA
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2027-hanabi-kokoniakari@kokoniakari.com
+DTSTAMP:20261230T134149Z
+DTSTART:20261231T145500Z
+DTEND:20261231T150300Z
+SUMMARY:ここに、あかり｜年越し花火を見に行く
+LOCATION:オンライン（スマホ・パソコン）
+URL:https://kokoniakari.com/?lang=ja&time=night
+DESCRIPTION:日本時間23時55分ごろに入園。空が見える場所
+ で「見上げる」をタップ。23時59分50秒からカウントダ
+ ウン。元日午前0時から3分間の花火です。\nhttps://kokonia
+ kari.com/?lang=ja&time=night
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
