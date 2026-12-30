@@ -2,6 +2,8 @@
 
 **目安は 8 分。** 目標は、一つの言葉を選んだ理由と、今年やってみたいことを相手に伝えることです。スマホかパソコンを用意します。登録は不要です。
 
+[授業用の二次元コード付き案内画像](../media/lesson.jpg) · [おみくじの引き方](https://kokoniakari.com/ja/omikuji/?utm_source=teacher)
+
 |時間|活動|声かけの例|
 |---|---|---|
 |1 分|[写真と案内](https://kokoniakari.com/ja/?utm_source=teacher) を見る|「何が見えますか。階段の上に何がありますか」|
